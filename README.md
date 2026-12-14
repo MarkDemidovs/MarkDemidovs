@@ -24,7 +24,7 @@
 ### about
 i build whatever sparks curiosity and pushes my skills forward.
 
-currently i am trying to apply myself in many fields, specifically web development and database technologies
+currently i am focused on rebuilding my portfolio, learning more things and applying for internships!
 
 ### stack
 
