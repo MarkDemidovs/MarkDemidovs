@@ -32,5 +32,5 @@ currently i am focused on rebuilding my portfolio, learning more things and appl
 frontend →  next.js • typescript • tailwind
 backend  →  express • postgresql • drizzle
 systems  →  c • python • java (learning) 
-tools    →  vscode • figma • vim
+tools    →  vscode • figma
 ```
